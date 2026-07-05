@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forer Effect — #ForLifeAndLimb</title><style>
+:root{
+  --bg:#faf9f6; --ink:#171717; --muted:#6b6b6b; --line:#e6e4df;
+  --accent:#c2410c; /* a restrained hi-vis-adjacent ember */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg); color:var(--ink);
+  font:400 18px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  padding:0 22px; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:620px;margin:0 auto}
+header.brand{padding:54px 0 34px;border-bottom:1px solid var(--line)}
+.brand a{color:var(--ink);text-decoration:none;letter-spacing:.02em;font-weight:600}
+.brand .hash{color:var(--accent)}
+.brand .tag{display:block;margin-top:8px;color:var(--muted);font-size:15px;font-weight:400}
+.feed{list-style:none;padding:18px 0 60px}
+.feed li{border-bottom:1px solid var(--line)}
+.feed a{display:block;color:var(--ink);text-decoration:none;padding:26px 0}
+.feed a:active{opacity:.6}
+.feed .hook{font-size:21px;line-height:1.4;font-weight:500}
+.feed .kicker{display:block;margin-top:10px;font-size:13px;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--muted)}
+/* card page */
+article{padding:48px 0 72px}
+.back{display:inline-block;margin:34px 0 0;color:var(--muted);text-decoration:none;font-size:14px}
+.back:hover{color:var(--accent)}
+article .kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+article h1{font-size:30px;line-height:1.25;font-weight:600;margin-bottom:26px}
+article .hook{font-size:22px;line-height:1.45;font-weight:500;margin-bottom:30px}
+article .body p{margin-bottom:18px;color:#262626}
+article .body ul{margin:0 0 18px 22px;color:#262626}
+article .body li{margin-bottom:8px;line-height:1.5}
+article .body strong{font-weight:600;color:var(--ink)}
+article .lesson{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);
+  color:var(--muted);font-size:16px}
+article .lesson b{color:var(--ink);font-weight:600}
+footer{border-top:1px solid var(--line);padding:26px 0 60px;color:var(--muted);font-size:13px}
+footer .src{display:block;margin-top:6px;word-break:break-word}
+/* email capture */
+.subscribe{margin:0;padding:30px 0;border-bottom:1px solid var(--line)}
+.subscribe.card{border-bottom:0;border-top:1px solid var(--line);margin-top:6px}
+.subscribe p{font-size:16px;color:var(--ink);margin-bottom:14px;font-weight:500}
+.subscribe form{display:flex;gap:8px;flex-wrap:wrap}
+.subscribe input[type=email]{flex:1 1 200px;min-width:0;padding:13px 14px;font-size:16px;
+  border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+.subscribe input[type=email]:focus{outline:2px solid var(--accent);outline-offset:0;border-color:var(--accent)}
+.subscribe button{padding:13px 20px;font-size:16px;font-weight:600;border:0;border-radius:8px;
+  background:var(--accent);color:#fff;cursor:pointer}
+.subscribe button:active{opacity:.8}
+.subscribe .fine{margin:10px 0 0;font-size:12px;color:var(--muted);font-weight:400}
+</style></head>
+<body><div class="wrap"><article><div class="kicker">Cognitive bias</div><h1>Forer Effect</h1><p class="hook">Tendency to think that generalized vague statements apply to us.</p><div class="body"><p>(Barnum Effect)</p>
+<p>Tendency to think that generalized vague statements apply to us. (Let’s have our fortunes told.)</p>
+<p>The bias behind the appeal of astrology. We see vague statements as applying specifically to us even when they apply to most everybody.</p></div><a class="back" href="../index.html">&larr; more</a></article><section class="subscribe card"><p>Want more of these?</p><form action="https://formspree.io/f/xlgyzoda" method="POST"><input type="email" name="email" placeholder="you@work.com" aria-label="Email address" required><button type="submit">Subscribe</button></form><p class="fine">No spam. Unsubscribe anytime.</p></section><footer>#ForLifeAndLimb<span class="src">Original #ForLifeAndLimb bias library (Tim Caylor)</span></footer></div></body></html>
